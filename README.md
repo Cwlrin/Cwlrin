@@ -21,16 +21,16 @@
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                     16 hrs 3 mins       █████████████████████████    99.53 % 
-Markdown                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     0.47 % 
+Other                     17 hrs 19 mins      █████████████████████████    99.56 % 
+Markdown                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     0.44 % 
 
 🔥 Editors: 
-Edge                      13 hrs 20 mins      █████████████████████░░░░    82.68 % 
-DSHTauri                  2 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░    17.32 % 
+Edge                      14 hrs 36 mins      █████████████████████░░░░    83.95 % 
+DSHTauri                  2 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░    16.05 % 
 
 💻 Operating System: 
-Windows                   16 hrs 7 mins       █████████████████████████   100.00 % 
+Windows                   17 hrs 24 mins      █████████████████████████   100.00 % 
 ```
 
- Last Updated on 12/10/2026 12:47:38 UTC
+ Last Updated on 12/11/2026 13:29:30 UTC
 <!--END_SECTION:waka-->
