@@ -21,19 +21,19 @@
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                     9 hrs 12 mins       ███████████████████████░░    92.93 % 
-Markdown                  29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░     4.94 % 
-Python                    8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     1.39 % 
-JSON                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     0.74 % 
+Other                     10 hrs 20 mins      ███████████████████████░░    93.11 % 
+Markdown                  29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░     4.41 % 
+Python                    12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░     1.82 % 
+JSON                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     0.66 % 
 
 🔥 Editors: 
-Edge                      5 hrs 32 mins       ██████████████░░░░░░░░░░░    55.86 % 
-Codex Vscode              3 hrs 40 mins       █████████░░░░░░░░░░░░░░░░    37.12 % 
-Unknown Editor            41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░     7.02 % 
+Edge                      6 hrs 43 mins       ███████████████░░░░░░░░░░    60.59 % 
+Codex Vscode              3 hrs 40 mins       ████████░░░░░░░░░░░░░░░░░    33.15 % 
+Unknown Editor            41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░     6.27 % 
 
 💻 Operating System: 
-Windows                   9 hrs 55 mins       █████████████████████████   100.00 % 
+Windows                   11 hrs 6 mins       █████████████████████████   100.00 % 
 ```
 
- Last Updated on 12/26/2026 04:26:31 UTC
+ Last Updated on 12/27/2026 04:05:00 UTC
 <!--END_SECTION:waka-->
